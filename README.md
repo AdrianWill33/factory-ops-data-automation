@@ -1,6 +1,6 @@
 # Factory Ops Data Automation
 
-一个面向工厂 ERP/MES 场景的数据自动化分析项目，模拟生产、库存、物料消耗、质检和发货数据，并用 Python、SQL Server 脚本、dbt 模型和 Excel 报表完成基础分析。
+一个面向工厂 ERP/MES 场景的数据自动化分析项目，模拟生产、库存、物料消耗、质检和发货数据，并用 Python、SQL Server 脚本和 Excel 报表完成基础分析。
 
 ## 项目目标
 
@@ -11,7 +11,6 @@
 - Python: 数据生成、数据校验、自动化 Excel 报表
 - Pandas: 数据清洗、指标计算与报表数据整理
 - SQL Server: 表结构设计与业务查询
-- dbt: staging、intermediate、marts 三层数据模型
 
 ## 目录结构
 
@@ -19,8 +18,6 @@
 data/
   raw/                 # 模拟原始 CSV 数据
   output/              # 自动生成的 Excel 报表
-dbt_factory_ops/
-  models/              # dbt 分层模型
 docs/
   business_process.md  # 业务流程图和需求说明
 scripts/
@@ -81,11 +78,3 @@ Excel 报表包含：
 - 物料超耗查询
 - 发货延期查询
 - 每日产量汇总
-
-## dbt 分层设计
-
-dbt 模型放在 `dbt_factory_ops/models`：
-
-- `staging`: 统一字段命名和类型转换
-- `intermediate`: 计算生产效率、库存风险、发货延期等业务中间表
-- `marts`: 输出最终报表层数据
