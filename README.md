@@ -89,7 +89,3 @@ dbt 模型放在 `dbt_factory_ops/models`：
 - `staging`: 统一字段命名和类型转换
 - `intermediate`: 计算生产效率、库存风险、发货延期等业务中间表
 - `marts`: 输出最终报表层数据
-
-## 简历描述参考
-
-基于 SQL Server、dbt 和 Python 搭建工厂生产库存数据分析项目，模拟 ERP/MES 场景下的生产工单、库存、物料消耗、质检和物流发货数据。使用 dbt 构建 staging、intermediate、marts 三层数据模型，沉淀生产达成率、库存预警、物料超耗、发货延期等核心指标；使用 Python + Pandas 完成数据清洗、异常识别和 Excel 报表自动生成，并输出业务流程图和指标说明文档，用于模拟数字化系统测试和业务培训场景。
