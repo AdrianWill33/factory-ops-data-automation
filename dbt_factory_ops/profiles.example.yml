@@ -1,0 +1,15 @@
+factory_ops:
+  target: dev
+  outputs:
+    dev:
+      type: sqlserver
+      driver: "ODBC Driver 18 for SQL Server"
+      server: "localhost"
+      port: 1433
+      database: factory_ops
+      schema: dbo
+      user: "your_username"
+      password: "your_password"
+      encrypt: false
+      trust_cert: true
+      threads: 4

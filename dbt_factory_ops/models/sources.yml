@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw
+    database: factory_ops
+    schema: dbo
+    tables:
+      - name: production_orders
+      - name: inventory_records
+      - name: material_consumption
+      - name: shipment_orders
+      - name: quality_records

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+
+.idea/
+.vscode/
+
+.env
+*.log
+
+dbt_factory_ops/target/
+dbt_factory_ops/logs/
+dbt_factory_ops/dbt_packages/
+dbt_factory_ops/profiles.yml

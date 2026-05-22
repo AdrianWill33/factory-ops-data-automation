@@ -1,0 +1,7 @@
+kpi_name,description,formula,scenario
+Production Achievement Rate,Measures whether actual production reached the planned quantity,actual_qty / planned_qty,Production plan tracking
+Inventory Warning,Identifies materials below safety stock,current_stock < safety_stock,Warehouse replenishment
+Material Overuse Rate,Measures whether actual material usage exceeded plan,actual_usage / planned_usage - 1,Material loss analysis
+Shipment Delay Days,Measures delivery delay against planned ship date,actual_ship_date - planned_ship_date,Logistics follow-up
+Yield Rate,Measures quality pass level in inspection,1 - defect_qty / inspection_qty,Quality monitoring
+Daily Output,Aggregates actual production quantity by date,sum(actual_qty),Daily operations review

@@ -1,0 +1,121 @@
+order_id,product_id,inspection_qty,defect_qty,defect_reason
+WO0001,P1002,47,2,Scratch
+WO0002,P1004,54,0,None
+WO0003,P1002,79,1,Color Difference
+WO0004,P1005,22,1,Color Difference
+WO0005,P1003,31,1,Color Difference
+WO0006,P1001,43,3,Color Difference
+WO0007,P1005,75,6,Color Difference
+WO0008,P1002,25,1,Assembly Issue
+WO0009,P1002,27,1,Color Difference
+WO0010,P1003,53,1,Size Error
+WO0011,P1002,73,0,None
+WO0012,P1002,68,0,None
+WO0013,P1003,39,3,Color Difference
+WO0014,P1004,54,3,Size Error
+WO0015,P1005,35,3,Assembly Issue
+WO0016,P1002,29,2,Size Error
+WO0017,P1002,79,1,Scratch
+WO0018,P1004,71,6,Scratch
+WO0019,P1005,35,1,Scratch
+WO0020,P1004,26,0,None
+WO0021,P1005,48,4,Scratch
+WO0022,P1005,35,0,None
+WO0023,P1003,45,3,Size Error
+WO0024,P1004,54,1,Scratch
+WO0025,P1002,28,2,Size Error
+WO0026,P1002,72,5,Assembly Issue
+WO0027,P1005,35,2,Size Error
+WO0028,P1005,62,3,Color Difference
+WO0029,P1002,39,2,Scratch
+WO0030,P1004,55,4,Size Error
+WO0031,P1004,60,6,Color Difference
+WO0032,P1004,23,1,Color Difference
+WO0033,P1004,70,8,Assembly Issue
+WO0034,P1002,64,6,Color Difference
+WO0035,P1002,29,2,Color Difference
+WO0036,P1005,31,3,Size Error
+WO0037,P1004,74,3,Assembly Issue
+WO0038,P1001,74,2,Color Difference
+WO0039,P1005,78,0,None
+WO0040,P1001,55,3,Color Difference
+WO0041,P1005,55,4,Size Error
+WO0042,P1001,44,1,Assembly Issue
+WO0043,P1005,33,2,Scratch
+WO0044,P1005,79,7,Assembly Issue
+WO0045,P1002,25,1,Scratch
+WO0046,P1003,37,3,Scratch
+WO0047,P1005,75,1,Size Error
+WO0048,P1002,71,8,Size Error
+WO0049,P1005,50,1,Assembly Issue
+WO0050,P1003,39,0,None
+WO0051,P1005,33,1,Scratch
+WO0052,P1004,67,7,Size Error
+WO0053,P1001,64,3,Color Difference
+WO0054,P1005,78,3,Assembly Issue
+WO0055,P1005,69,4,Color Difference
+WO0056,P1001,49,4,Assembly Issue
+WO0057,P1002,39,2,Assembly Issue
+WO0058,P1002,52,3,Color Difference
+WO0059,P1002,26,3,Assembly Issue
+WO0060,P1002,78,3,Assembly Issue
+WO0061,P1002,40,3,Scratch
+WO0062,P1001,56,6,Size Error
+WO0063,P1003,67,2,Scratch
+WO0064,P1001,36,4,Color Difference
+WO0065,P1001,38,1,Size Error
+WO0066,P1005,41,1,Color Difference
+WO0067,P1001,56,6,Size Error
+WO0068,P1004,51,4,Assembly Issue
+WO0069,P1005,36,3,Color Difference
+WO0070,P1002,49,1,Assembly Issue
+WO0071,P1005,30,1,Color Difference
+WO0072,P1002,31,0,None
+WO0073,P1004,53,0,None
+WO0074,P1003,73,1,Scratch
+WO0075,P1003,68,0,None
+WO0076,P1005,46,1,Size Error
+WO0077,P1004,24,2,Size Error
+WO0078,P1004,20,0,None
+WO0079,P1005,52,3,Assembly Issue
+WO0080,P1005,23,2,Color Difference
+WO0081,P1004,62,7,Scratch
+WO0082,P1005,20,2,Color Difference
+WO0083,P1002,20,0,None
+WO0084,P1002,53,5,Assembly Issue
+WO0085,P1004,54,2,Scratch
+WO0086,P1004,52,6,Color Difference
+WO0087,P1001,71,2,Scratch
+WO0088,P1005,78,1,Size Error
+WO0089,P1001,35,1,Assembly Issue
+WO0090,P1004,72,5,Assembly Issue
+WO0091,P1005,70,6,Scratch
+WO0092,P1002,43,3,Color Difference
+WO0093,P1003,56,1,Size Error
+WO0094,P1001,39,0,None
+WO0095,P1001,61,0,None
+WO0096,P1001,25,3,Color Difference
+WO0097,P1002,44,4,Color Difference
+WO0098,P1005,23,2,Scratch
+WO0099,P1001,64,2,Scratch
+WO0100,P1002,51,6,Color Difference
+WO0101,P1003,61,5,Scratch
+WO0102,P1005,77,8,Scratch
+WO0103,P1004,34,1,Color Difference
+WO0104,P1004,37,0,None
+WO0105,P1004,79,1,Assembly Issue
+WO0106,P1003,77,8,Scratch
+WO0107,P1001,31,2,Scratch
+WO0108,P1003,33,1,Color Difference
+WO0109,P1002,79,1,Assembly Issue
+WO0110,P1004,30,1,Color Difference
+WO0111,P1003,63,5,Color Difference
+WO0112,P1005,68,2,Scratch
+WO0113,P1002,52,5,Assembly Issue
+WO0114,P1002,23,0,None
+WO0115,P1002,47,1,Scratch
+WO0116,P1002,41,4,Color Difference
+WO0117,P1001,69,5,Scratch
+WO0118,P1002,60,4,Color Difference
+WO0119,P1004,51,1,Assembly Issue
+WO0120,P1005,55,3,Color Difference
