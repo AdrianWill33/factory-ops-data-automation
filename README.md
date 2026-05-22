@@ -1,6 +1,6 @@
 # Factory Ops Data Automation
 
-一个面向工厂数字化实习岗位的入门级数据项目，模拟 ERP/MES 场景下的生产、库存、物料消耗、质检和发货数据，并用 Python、SQL Server 脚本、dbt 模型和 Excel 报表完成基础分析。
+一个面向工厂 ERP/MES 场景的数据自动化分析项目，模拟生产、库存、物料消耗、质检和发货数据，并用 Python、SQL Server 脚本、dbt 模型和 Excel 报表完成基础分析。
 
 ## 项目目标
 
